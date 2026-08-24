@@ -1,0 +1,62 @@
+[
+  {
+    "reference": "NO/2019/4234",
+    "full_name": "DELGADO, Maria",
+    "date_of_birth": "1971-04-02",
+    "address": "118 Cedar Avenue, Northgate",
+    "benefit_code": "HSP-B",
+    "benefit_name": "Housing Support Plan B",
+    "status": "Active",
+    "award_date": "2019-03-12",
+    "review_due": "2026-05-14",
+    "monthly_amount": "450.00"
+  },
+  {
+    "reference": "NO/2021/8821",
+    "full_name": "WILSON, James",
+    "date_of_birth": "1985-11-20",
+    "address": "42 Pine St, Southridge",
+    "benefit_code": "MED-A",
+    "benefit_name": "Medical Assistance A",
+    "status": "Active",
+    "award_date": "2021-08-01",
+    "review_due": "2026-08-01",
+    "monthly_amount": "280.00"
+  },
+  {
+    "reference": "NO/2020/5512",
+    "full_name": "CONNOR, Sarah",
+    "date_of_birth": "1979-05-14",
+    "address": "742 Evergreen Terr, Springfield",
+    "benefit_code": "FOD-C",
+    "benefit_name": "Food Security Credit C",
+    "status": "Pending Review",
+    "award_date": "2020-01-15",
+    "review_due": "2026-03-01",
+    "monthly_amount": "320.00"
+  },
+  {
+    "reference": "NO/2022/1049",
+    "full_name": "CHEN, Robert",
+    "date_of_birth": "1990-08-30",
+    "address": "15 Ocean Boulevard, Westport",
+    "benefit_code": "HSP-A",
+    "benefit_name": "Housing Support Plan A",
+    "status": "Active",
+    "award_date": "2022-04-10",
+    "review_due": "2027-04-10",
+    "monthly_amount": "600.00"
+  },
+  {
+    "reference": "NO/2018/9902",
+    "full_name": "PATEL, Aisha",
+    "date_of_birth": "1994-09-12",
+    "address": "56 Birch Rd, Southridge",
+    "benefit_code": "EDU-B",
+    "benefit_name": "Education Assistance B",
+    "status": "Active",
+    "award_date": "2018-09-01",
+    "review_due": "2026-09-01",
+    "monthly_amount": "500.00"
+  }
+]
